@@ -15,6 +15,7 @@ if __name__ == "__main__":
     name = sys.argv[1]
     categories = sys.argv[2]
     participants = int(sys.argv[3])
+    result = sys.argv[4]
     result = check_event(categories, participants)
     print("name:", name)
     print("categories:", categories)
