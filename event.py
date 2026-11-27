@@ -1,0 +1,23 @@
+import sys
+def check_event(categories,participants):
+    if categories == "student":
+        fee = 2000
+    elif categories == "faculty":
+        fee = 4000
+    elif categories == "industry":
+        fee = 5000
+    else:
+        fee = 0
+    result = fee * participants
+name = sys.argv[1]
+categories = sys.argv[2]
+participants = int(sys.argv[3])
+result = check_event(categories,participants)
+print("name:",name)
+print("categories:",categories)
+print("participants:",participants)
+print("result:",result)
+
+
+
+
