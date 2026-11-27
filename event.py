@@ -18,8 +18,8 @@ if __name__ == "__main__":
     result = check_event(categories, participants)
     print("name:", name)
     print("categories:", categories)
-print("participants:",participants)
-print(" check_event:",result)
+    print("participants:", participants)
+    print("check_event:", result)
 
 
 
