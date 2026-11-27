@@ -16,7 +16,7 @@ result = check_event(categories,participants)
 print("name:",name)
 print("categories:",categories)
 print("participants:",participants)
-print("result:",result)
+print(" check_event:",result)
 
 
 
